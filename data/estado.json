@@ -1,17 +1,6 @@
 {
  "alerta_dgt_enviada": false,
- "avisados": {
-  "dgt-30679151": {
-   "categoria": "Accidente",
-   "desde": "2026-12-03T21:40:34+01:00",
-   "fuera": "2026-12-04T05:00:59+01:00"
-  },
-  "dgt-30681260": {
-   "categoria": "Accidente",
-   "desde": "2026-12-04T02:20:39+01:00",
-   "fuera": "2026-12-04T04:50:40+01:00"
-  }
- },
+ "avisados": {},
  "fallos_dgt": 0,
  "inicializado": true,
  "version": 1
