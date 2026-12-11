@@ -1,11 +1,6 @@
 {
  "alerta_dgt_enviada": false,
  "avisados": {
-  "dgt-30878618": {
-   "categoria": "Accidente",
-   "desde": "2026-12-10T22:20:39+01:00",
-   "fuera": "2026-12-10T22:30:48+01:00"
-  },
   "dgt-30878773": {
    "categoria": "Accidente",
    "desde": "2026-12-10T22:30:48+01:00",
