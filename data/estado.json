@@ -1,22 +1,6 @@
 {
  "alerta_dgt_enviada": false,
- "avisados": {
-  "dgt-30993536": {
-   "categoria": "Accidente",
-   "desde": "2026-12-15T09:40:33+01:00",
-   "fuera": "2026-12-15T12:00:52+01:00"
-  },
-  "dgt-30993537": {
-   "categoria": "Accidente",
-   "desde": "2026-12-15T09:40:33+01:00",
-   "fuera": "2026-12-15T12:00:52+01:00"
-  },
-  "dgt-30994957": {
-   "categoria": "Accidente",
-   "desde": "2026-12-15T10:10:25+01:00",
-   "fuera": "2026-12-15T12:00:52+01:00"
-  }
- },
+ "avisados": {},
  "fallos_dgt": 0,
  "inicializado": true,
  "version": 1
