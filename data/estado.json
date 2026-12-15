@@ -14,6 +14,16 @@
   "dgt-30991067": {
    "categoria": "Accidente",
    "desde": "2026-12-15T08:50:33+01:00",
+   "fuera": "2026-12-15T09:40:33+01:00"
+  },
+  "dgt-30993536": {
+   "categoria": "Accidente",
+   "desde": "2026-12-15T09:40:33+01:00",
+   "fuera": null
+  },
+  "dgt-30993537": {
+   "categoria": "Accidente",
+   "desde": "2026-12-15T09:40:33+01:00",
    "fuera": null
   }
  },
