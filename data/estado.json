@@ -1,7 +1,7 @@
 {
- "alerta_dgt_enviada": false,
+ "alerta_dgt_enviada": true,
  "avisados": {},
- "fallos_dgt": 5,
+ "fallos_dgt": 6,
  "inicializado": true,
  "version": 1
 }
