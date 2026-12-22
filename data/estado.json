@@ -10,6 +10,11 @@
    "categoria": "Accidente",
    "desde": "2026-12-22T21:10:27+01:00",
    "fuera": null
+  },
+  "dgt-31221442": {
+   "categoria": "Accidente",
+   "desde": "2026-12-22T21:30:37+01:00",
+   "fuera": null
   }
  },
  "fallos_dgt": 0,
