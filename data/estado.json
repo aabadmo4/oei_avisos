@@ -4,6 +4,11 @@
   "dgt-31305243": {
    "categoria": "Accidente",
    "desde": "2026-12-24T20:50:27+01:00",
+   "fuera": "2026-12-24T21:00:46+01:00"
+  },
+  "dgt-31305440": {
+   "categoria": "Accidente",
+   "desde": "2026-12-24T21:00:46+01:00",
    "fuera": null
   }
  },
